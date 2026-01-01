@@ -1,0 +1,78 @@
+﻿body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #eef2ff, #ffffff);
+  color: #222;
+}
+
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+
+header h1 {
+  font-size: 2.7em;
+  margin-bottom: 10px;
+}
+
+
+header p {
+  font-size: 1.2em;
+  opacity: 0.9;
+}
+
+
+/* Button */
+.btn {
+  margin-top: 25px;
+  display: inline-block;
+  padding: 14px 30px;
+  background: #22c55e;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 30px;
+}
+
+
+/* Sections */
+section {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+
+section h2 {
+  color: #1e40af;
+}
+
+
+/* Services */
+.services ul {
+  list-style: none;
+  padding: 0;
+}
+
+
+.services li {
+  padding: 10px 0;
+  font-size: 1.1em;
+}
+
+
+/* Footer */
+footer {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
